@@ -8,6 +8,13 @@ This portfolio highlights my PLC programming, HMI integration, fault-handling lo
 
 ## Featured Projects
 
+### [Loco Moco Choco Distribution — Automated Milkshake Batching](https://github.com/Shaileshdhkl/Loco-Moco-Choco-Distribution)
+Studio 5000 Logix Designer · View Designer · CompactLogix 5380 · PanelView 5510 · PowerFlex 525
+
+- Led the PLC ladder logic for recipe-based ingredient dosing, batch sequencing, automatic batch counting, and fault/reset handling.
+- Helped refine the HMI and tested the integrated PLC, HMI, and drive with teammate Karun Tiwari in our final lab demonstration.
+- Published the PLC and HMI source projects and the engineering report.
+
 ### [PLC–HMI Tank Process Control System](https://github.com/Shaileshdhkl/PLC-HMI-Tank-Process-Control)
 Studio 5000 Logix Designer · View Designer · CompactLogix 5380 · PanelView 5510 · PowerFlex 525 · Ladder Logic
 
